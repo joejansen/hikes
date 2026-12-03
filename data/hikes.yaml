@@ -6716,3 +6716,37 @@
   obscurity: 3
   status: researching
   notes: ""
+
+- slug: gr-141-serrania-de-ronda
+  name: GR-141 Gran Senda de la Serranía de Ronda
+  country: Spain
+  region: Serranía de Ronda, Málaga, Andalusia
+  coordinates: [36.64, -5.22]
+  style: hut-to-hut
+  accommodation: [hotel, guesthouse]
+  pack_weight: light
+  length_km: 112
+  length_days: 6
+  elevation_gain_m: 4500
+  difficulty: moderate
+  best_seasons: [March, April, May, October, November]
+  highlights:
+    - Six-stage loop that starts and ends at Ronda's Puente Nuevo, crossing the Tajo gorge on the way in and out
+    - Follows the Guadiaro valley past the Cueva del Gato, then up into the chestnut and cork-oak forest of the Genal valley
+    - White hill villages at every stage end (Jimera de Líbar, El Colmenar, Benarrabá, Benalauría, Alpandeire), with small family-run hotels and casas rurales
+    - Ronda–Algeciras railway follows the Guadiaro, so once it reopens the first stages can be walked as day hikes from a station
+    - Few foreign walkers; mostly old mule tracks between villages rather than roads
+  downsides:
+    - Hot and exposed from late May; one 2026 report had days above 30 °C with little shade and no water for the first ~18 km
+    - Many sections cross private farmland through wire-tied gates, and waymarking there is sparse; carry a GPS track
+    - Only two campsites on the loop, and the Ronda–Algeciras railway is closed (storm landslides, then upgrade works) with reopening planned for late 2027, so no train shortcuts until then
+  guide_links:
+    - title: Traileasy - first-person 3-day report (May 2026) with stage km/ascent, hotels and heat/water/gate warnings
+      url: https://www.traileasy.com/blogs/gr-141-serrania-de-ronda
+    - title: Diputación de Málaga - official 85-page English topographic guide to all six GR-141 stages
+      url: https://www.calameo.com/books/000256112032313759ad7
+    - title: Mountain Lifestyle - day report walking the Benaoján-to-Ronda section, with photos
+      url: https://mountain-lifestyle.blogspot.com/2019/12/hiking-on-gr141-to-ronda.html
+  obscurity: 4
+  status: researching
+  notes: ""
